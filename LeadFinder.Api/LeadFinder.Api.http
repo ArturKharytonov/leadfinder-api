@@ -1,0 +1,20 @@
+@Host = https://localhost:7218
+
+###
+
+POST {{Host}}/api/search-runs
+Content-Type: application/json
+
+{
+  "locations": ["London", "Manchester", "Leeds"]
+}
+
+###
+
+GET {{Host}}/api/search-runs/00000000-0000-0000-0000-000000000000
+Accept: application/json
+
+###
+
+GET {{Host}}/api/search-runs?take=5
+Accept: application/json

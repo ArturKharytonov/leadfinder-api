@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="LeadFinder.Api.Tests/LeadFinder.Api.Tests.csproj" />
+  <Project Path="LeadFinder.Api/LeadFinder.Api.csproj" />
+  <Project Path="LeadFinder.Application/LeadFinder.Application.csproj" />
+  <Project Path="LeadFinder.Domain/LeadFinder.Domain.csproj" />
+  <Project Path="LeadFinder.Infrastructure/LeadFinder.Infrastructure.csproj" />
+  <Project Path="LeadFinder.Persistence/LeadFinder.Persistence.csproj" />
+</Solution>
